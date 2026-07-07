@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conforto da Lulu | Hospedagem e Cuidado Pet Especializado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">🐾 Conforto da Lulu</div>
+            <nav>
+                <a href="#sobre">Sobre Nós</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#diferenciais">Diferenciais</a>
+                <a href="#contato">Reservas</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>O aconchego e a segurança que o seu pet merece</h1>
+            <p>Hospedagem familiar, daycare e cuidados humanizados em Manaus. Um verdadeiro lar temporário para cães de todos os portes e gatos!</p>
+            <a href="#contato" class="btn-primary">Agendar uma Visita</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section-container">
+        <h2 class="section-title">Sobre o Conforto da Lulu</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>O <strong>Conforto da Lulu</strong> nasceu da paixão genuína por oferecer um ambiente de cuidado superior, seguro e livre de estresse para os animais de estimação. Sabemos que cada pet é único, com sua própria personalidade, rotina e necessidades emocionais.</p>
+                <p>Nossa fundação une o rigor do gerenciamento profissional e o planejamento de processos a um olhar profundamente humanizado e cuidadoso, garantindo que a estadia do seu melhor amigo seja monitorada nos mínimos detalhes. Aqui, seu pet não fica apenas hospedado; ele ganha uma rotina enriquecedora cheia de carinho, socialização monitorada e muita diversão.</p>
+            </div>
+            <div class="about-image-box">
+                <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=600" alt="Pet feliz recebendo carinho no Conforto da Lulu">
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="section-container bg-light">
+        <h2 class="section-title">Nossos Serviços Especializados</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🏨</div>
+                <h3>Hospedagem Familiar</h3>
+                <p>Pernoites com atenção individualizada, dormitórios higienizados e climatizados. Ideal para quem quer viajar com total tranquilidade.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">☀️</div>
+                <h3>Creche (Daycare)</h3>
+                <p>Atividades recreativas, gasto de energia e socialização monitorada para o seu pet voltar para casa feliz e relaxado.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🧼</div>
+                <h3>Estética & Cuidados</h3>
+                <p>Banhos relaxantes e cuidados higiênicos com produtos específicos para manter os pelos brilhantes, macios e cheirosos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="diferenciais" class="section-container">
+        <h2 class="section-title">Por Que Nos Escolher?</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <h4>🎯 Gestão e Processos Claros</h4>
+                <p>Rotina organizada com cumprimento estrito de horários, alimentação controlada e comunicação transparente com envio diário de fotos e vídeos.</p>
+            </div>
+            <div class="feature-item">
+                <h4>🏡 Ambiente Acolhedor</h4>
+                <p>Estrutura totalmente protegida e livre de gaiolas, ideal para o bem-estar e segurança de cães de pequeno porte e felinos.</p>
+            </div>
+            <div class="feature-item">
+                <h4>📍 Localização em Manaus</h4>
+                <p>Um espaço planejado com muito carinho bem pertinho de você, garantindo facilidade no check-in e check-out.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section-container bg-light">
+        <h2 class="section-title">Solicite uma Reserva</h2>
+        <div class="contact-grid">
+            <form id="form-reserva" class="contact-form">
+                <div class="form-group">
+                    <label for="nome-tutor">Nome do Tutor:</label>
+                    <input type="text" id="nome-tutor" required placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                    <label for="nome-pet">Nome do Pet:</label>
+                    <input type="text" id="nome-pet" required placeholder="Ex: Thor, Mel, Luna">
+                </div>
+                <div class="form-group">
+                    <label for="tipo-pet">Espécie / Porte:</label>
+                    <select id="tipo-pet">
+                        <option value="porte-pequeno">Cão de Porte Pequeno (Ex: Yorkshire, Pomerânia, Shih Tzu)</option>
+                        <option value="porte-medio">Cão de Porte Médio / Grande</option>
+                        <option value="gato">Gato</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="servico">Serviço Pretendido:</label>
+                    <select id="servico">
+                        <option value="hospedagem">Hospedagem (Pernoite)</option>
+                        <option value="daycare">Creche (Daycare)</option>
+                        <option value="cuidados">Cuidados Estéticos</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem ou Detalhes Especiais:</label>
+                    <textarea id="mensagem" rows="4" placeholder="Conte-nos sobre a alimentação, comportamento, restrições ou medicamentos do seu pet..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Solicitação via WhatsApp</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Canais de Atendimento</h3>
+                <p>📍 Manaus - Amazonas, Brasil</p>
+                <p>📱 WhatsApp: (92) 99999-9999</p>
+                <p>📧 E-mail: contato@confortodalulu.com.br</p>
+                
+                <h3>Horários de Funcionamento</h3>
+                <p><strong>Segunda a Sexta:</strong> 07:00 às 19:00<br>
+                <strong>Sábados e Feriados:</strong> 08:00 às 16:00</p>
+                <p class="security-note">🔒 <em>Seu pet monitorado, amado e seguro 24h por dia.</em></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Conforto da Lulu. Todos os direitos reservados. | Manaus/AM</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
